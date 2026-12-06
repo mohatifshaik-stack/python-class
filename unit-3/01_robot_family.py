@@ -51,7 +51,7 @@
 #         print(f"{self.name} [{self.age}] SRN: {self.srn}")
 
 
-# s1=Student("deepa",19,"R25EV045")
+# s1=Student("Student D",19,"S004")
 # s1.show()
 #-------------------------------------------------------------------------------------------------------------
 # write a base class Vehicle with name  and wheels and a method called describe.with car(Vehicle) whose constructs takes name and fuel
